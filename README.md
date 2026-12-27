@@ -27,4 +27,9 @@ pip install -r requirements.txt
 python sextant.py
 ```
 
-It downloads the data when it runs. These are links between measurements, not proof that one causes the other.
+It downloads the data when it runs.
+
+## Limits
+
+- These are links between measurements, not proof that one causes the other.
+- The datasets are small, tidy teaching sets, and some are decades old.

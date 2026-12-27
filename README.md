@@ -1,4 +1,4 @@
-# Sextant
+# Sextant: exploratory data analysis of six datasets
 
 Six well-known datasets, each with one finding that a quick look gets wrong.
 
